@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello — My First Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+
+  <main class="hero">
+    <span class="badge">Live on the web 🎉</span>
+    <h1 id="greeting">Hello, World!</h1>
+    <p class="subtitle">
+      This is a simple HTML, CSS &amp; JavaScript website. Click the button below to
+      see JavaScript in action.
+    </p>
+
+    <button id="click-btn" class="btn">Click me</button>
+    <p id="click-count" class="count">You've clicked 0 times.</p>
+
+    <section class="clock" aria-live="polite">
+      <p class="clock-label">Current time</p>
+      <p id="clock" class="clock-time">--:--:--</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> My Website. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
